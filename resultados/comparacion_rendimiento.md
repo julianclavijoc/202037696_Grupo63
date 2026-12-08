@@ -3,30 +3,37 @@
 
 ## Escenario 5: Control de servomotores
 
-Se evaluaron dos versiones del algoritmo encargado
+Se compararon dos versiones del algoritmo encargado
 de procesar 16.000 lecturas de angulos.
 
 | Indicador | Original | Optimizado |
 |---|---:|---:|
-| Tiempo de ejecucion | 8.539365 ms | 0.609021 ms |
+| Tiempo de ejecucion | 6.893762 ms | 0.576295 ms |
 | Lecturas procesadas | 16000 | 16000 |
-| Resultado funcional | Correcto | Correcto |
 
-## Analisis de resultados
+**Mejora obtenida: 91.64 %**
 
-El algoritmo optimizado redujo el tiempo de ejecucion
-de 8.539365 ms a 0.609021 ms, alcanzando una mejora
-del 92.87 %.
+## Metodologia de medicion
 
-Esta optimizacion se obtuvo reemplazando conversiones
-innecesarias de numeros a texto y posteriormente a
-enteros por una conversion directa mediante int()
-y una comprension de listas.
+Se utilizaron cinco repeticiones de diez ejecuciones
+para cada version del algoritmo. Se selecciono el
+menor tiempo promedio registrado.
+
+La version original utiliza conversion de numero
+a texto, posteriormente a decimal y finalmente
+a entero.
+
+La version optimizada realiza directamente la
+conversion mediante int().
+
+## Verificacion funcional
+
+Se comprobo que ambas versiones generan exactamente
+los mismos resultados para las 16.000 lecturas.
 
 ## Conclusion
 
-La optimizacion permitio disminuir las operaciones
-realizadas por el procesador y mejorar la eficiencia
-del algoritmo, conservando los resultados funcionales.
-Ademas, la aplicacion de PEP 8 facilita la lectura
-y el mantenimiento del codigo.
+La optimizacion redujo considerablemente el tiempo
+de procesamiento, alcanzando una mejora del 91.64 %.
+Esto demuestra la importancia de eliminar operaciones
+innecesarias y aplicar buenas practicas de programacion.
