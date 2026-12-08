@@ -89,34 +89,35 @@ La integracion permitio organizar tres desarrollos
 independientes en una estructura modular de Python.
 
 En la Tarea 2 se implemento una simulacion de proteccion
-para un banco de baterias de 24 V, considerando los
-umbrales de tension establecidos en la guia academica.
+para un banco de baterias de 24 V. Las pruebas permitieron
+verificar las respuestas ante diferentes niveles
+de voltaje.
 
 En la Tarea 3 se estructuraron los registros del
-controlador Phocos MPPT utilizando diccionarios
-anidados, conservando las direcciones 0x10, 0x11 y 0x15.
+controlador Phocos MPPT mediante diccionarios anidados.
+Se verificaron correctamente las consultas 0x10,
+BATTERY y 0x15.
 
-En la Tarea 4 se evaluo el procesamiento de 16.000
-lecturas de angulos de servomotores. Los resultados
-obtenidos fueron los siguientes:
+En la Tarea 4 se evaluaron dos versiones de un algoritmo
+para procesar 16.000 lecturas de angulos de servomotores.
+
+Los resultados de la comparacion controlada fueron:
 
 | Indicador | Original | Optimizado |
 |---|---:|---:|
-| Tiempo de ejecucion | 8.539365 ms | 0.609021 ms |
-| Lecturas procesadas | 16.000 | 16.000 |
+| Tiempo de ejecucion | 6.893762 ms | 0.576295 ms |
+| Lecturas procesadas | 16000 | 16000 |
 
-La reduccion del tiempo de ejecucion fue del 92.87 %.
-Esto demuestra que eliminar operaciones innecesarias
-puede mejorar significativamente el rendimiento
-computacional sin modificar los resultados funcionales
-del algoritmo evaluado.
+La mejora obtenida fue del 91.64 %. Para esta medicion
+se realizaron cinco repeticiones de diez ejecuciones
+por version y se selecciono el menor tiempo promedio.
 
-La aplicacion de PEP 8 tambien contribuyo a mejorar
-la organizacion, indentacion y legibilidad del codigo.
+Se verifico que ambos algoritmos generaran exactamente
+los mismos resultados. La optimizacion se logro
+eliminando conversiones innecesarias de datos.
 
-Es importante aclarar que la medicion de rendimiento
-corresponde al algoritmo de servomotores y no a los
-otros dos modulos.
+La aplicacion de PEP 8 contribuye a mejorar la
+organizacion, legibilidad y mantenimiento del codigo.
 
 ## 5. Conclusiones
 
